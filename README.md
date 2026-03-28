@@ -31,7 +31,12 @@ This project consists of 5 professional Bash shell scripts designed to audit and
 
 ### 5. [script5_manifesto.sh](script5_manifesto.sh)
 - **Goal:** Open Source Manifesto Generator.
-- **Functionality:** An interactive script that gathers user opinions on open-source software and freedom. It generates a personalized manifesto paragraph and saves it to a unique file named `manifesto_[username].txt`.
+- **Functionality:** An interactive script that gathers user opinions on open-source software and freedom.
+
+---
+
+## Project Outputs
+The official terminal outputs for each script can be found in the [OUTPUT.md](OUTPUT.md) file. These illustrate the scripts' functionality in a simulated Linux environment.
 
 ---
 
