@@ -11,6 +11,7 @@ This project consists of 5 professional Bash shell scripts designed to audit and
 
 ---
 
+
 ## Script Descriptions
 
 ### 1. [script1_identity.sh](script1_identity.sh)

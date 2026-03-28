@@ -21,6 +21,7 @@ This license ensures the software remains free and open for everyone.
 ==========================================================
 ```
 
+
 ## 2. FOSS Package Inspector
 **Script:** `script2_inspector.sh`
 ```text

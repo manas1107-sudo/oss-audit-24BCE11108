@@ -12,6 +12,7 @@
 # Clear the terminal for a professional presentation
 clear
 
+
 # Define a header for the report
 echo "=========================================================="
 echo "          SYSTEM IDENTITY AND AUDIT REPORT                "

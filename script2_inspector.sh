@@ -21,6 +21,7 @@ check_dpkg() {
     fi
 }
 
+
 # Function to check git on RHEL-based systems
 check_rpm() {
     # rpm -q checks if the package is installed

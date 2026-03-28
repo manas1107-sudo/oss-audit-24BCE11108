@@ -17,6 +17,7 @@ mock_uptime() {
     echo "up 2 days, 4 hours, 12 minutes (simulated)"
 }
 
+
 # Define the mock root directory
 MOCK_ROOT="./mock_root"
 

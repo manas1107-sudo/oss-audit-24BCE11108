@@ -17,6 +17,7 @@ echo "=========================================================="
 echo "Welcome! Please answer the following questions to build your philosophy."
 echo ""
 
+
 # read -p prompts the user and stores their input in the specified variable
 read -p "1. Name an open-source tool you use regularly (e.g., Git, Linux): " TOOL_NAME
 read -p "2. What does 'digital freedom' mean to you in one phrase? " FREEDOM_MEANING

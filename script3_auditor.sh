@@ -15,6 +15,7 @@ echo "=========================================================="
 echo "          DISK AND PERMISSION AUDIT REPORT                "
 echo "=========================================================="
 
+
 # Header for the table output
 printf "%-25s %-10s %-10s %-15s\n" "Directory Path" "Size" "Owner" "Permissions"
 echo "----------------------------------------------------------"

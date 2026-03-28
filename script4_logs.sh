@@ -15,6 +15,7 @@ if [ -z "$1" ]; then
     exit 1
 fi
 
+
 LOGFILE=$1
 # Default the keyword to "error" if $2 is not provided
 KEYWORD=${2:-"error"}
