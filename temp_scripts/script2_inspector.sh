@@ -3,7 +3,7 @@
 # ==============================================================================
 # Script Name: script2_inspector.sh
 # Goal: FOSS Package Inspector
-# Author: Gaurav
+# Author: Manas
 # Description: Checks if git is installed, finds its version, and prints 
 # short philosophies about common FOSS packages using a case statement.
 # ==============================================================================

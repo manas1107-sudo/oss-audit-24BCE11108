@@ -3,7 +3,7 @@
 # ==============================================================================
 # Script Name: launcher.sh
 # Goal: Run Linux Audit Scripts on Windows (Simulation Mode)
-# Author: Gaurav
+# Author: Manas
 # Description: This script sets up a mock Linux environment and runs the 
 # audit scripts against it to produce realistic audit output for your project.
 # ==============================================================================

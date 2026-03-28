@@ -3,7 +3,7 @@
 # ==============================================================================
 # Script Name: script3_auditor.sh
 # Goal: Disk and Permission Auditor
-# Author: Gaurav
+# Author: Manas
 # Description: Loops through a list of directories including system and 
 # Git-specific paths. Reports size, ownership, and permissions.
 # ==============================================================================

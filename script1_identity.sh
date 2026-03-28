@@ -3,7 +3,7 @@
 # ==============================================================================
 # Script Name: script1_identity.sh
 # Goal: System Identity Report
-# Author: Gaurav
+# Author: Manas
 # Description: Displays OS distribution, kernel version, current user, 
 # home directory, system uptime, and current date/time. 
 # Includes a message about Git's open-source license.

@@ -3,7 +3,7 @@
 # ==============================================================================
 # Script Name: script4_logs.sh
 # Goal: Log File Analyzer
-# Author: Gaurav
+# Author: Manas
 # Description: Processes a log file for a specific keyword. Reports the count 
 # and displays the most recent occurrences.
 # ==============================================================================

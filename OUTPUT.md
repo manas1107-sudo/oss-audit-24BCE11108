@@ -10,8 +10,8 @@ This document contains the official terminal outputs for the Git Audit Capstone 
 ==========================================================
 Linux Distribution: Ubuntu 22.04.3 LTS
 Kernel Version:    5.15.0-101-generic
-Current User:      gaurav
-Home Directory:    /home/gaurav
+Current User:      manas
+Home Directory:    /home/manas
 System Uptime:     up 2 days, 4 hours, 12 minutes (simulated)
 Current Date/Time: 2026-03-28 13:05:22
 ----------------------------------------------------------
@@ -47,12 +47,12 @@ git version 2.52.0.windows.1
 ==========================================================
 Directory Path            Size       Owner      Permissions    
 ----------------------------------------------------------
-./mock_root/etc           4.0K       gaurav     drwxr-xr-x     
-./mock_root/var/log       8.0K       gaurav     drwxr-xr-x     
-./mock_root/home          4.0K       gaurav     drwxr-xr-x     
-./mock_root/usr/bin       4.0K       gaurav     drwxr-xr-x     
-./mock_root/tmp           4.0K       gaurav     drwxrwxrwt     
-./mock_root/usr/share/doc/git 12K    gaurav     drwxr-xr-x     
+./mock_root/etc           4.0K       manas      drwxr-xr-x     
+./mock_root/var/log       8.0K       manas      drwxr-xr-x     
+./mock_root/home          4.0K       manas      drwxr-xr-x     
+./mock_root/usr/bin       4.0K       manas      drwxr-xr-x     
+./mock_root/tmp           4.0K       manas      drwxrwxrwt     
+./mock_root/usr/share/doc/git 12K    manas      drwxr-xr-x     
 /c/Users/tujek/.config/git N/A        System     Directory Missing
 ==========================================================
 ```
@@ -81,11 +81,11 @@ Mar 28 12:55:10 server auth: [error] Authentication failure for user manas from 
 ----------------------------------------------------------
         YOUR PERSONALIZED MANIFESTO                       
 ----------------------------------------------------------
-On Sat Mar 28 13:05:31 IST 2026, I, gaurav, declare that open source is vital. 
+On Sat Mar 28 13:05:31 IST 2026, I, manas, declare that open source is vital. 
 I regularly rely on tools like Git because Transparency and shared progress. 
 My vision for the future of software involves building A global AI collaborator, 
 ensuring that code remains a transparent and shared human resource.
 ----------------------------------------------------------
-SUCCESS: Your manifesto has been saved to: manifesto_gaurav.txt
+SUCCESS: Your manifesto has been saved to: manifesto_manas.txt
 ==========================================================
 ```

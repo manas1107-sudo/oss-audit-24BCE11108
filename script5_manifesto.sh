@@ -3,7 +3,7 @@
 # ==============================================================================
 # Script Name: script5_manifesto.sh
 # Goal: Open Source Manifesto Generator
-# Author: Gaurav
+# Author: Manas
 # Description: Interactively asks for user opinions on open source and 
 # generates a personalized manifesto file.
 # ==============================================================================

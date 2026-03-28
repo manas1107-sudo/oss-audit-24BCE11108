@@ -1,5 +1,5 @@
 Mar 28 09:12:01 server systemd[1]: Started Periodic Background Migration Service.
-Mar 28 09:15:22 server sshd[4102]: Accepted password for gaurav from 192.168.1.10 port 52122 ssh2
+Mar 28 09:15:22 server sshd[4102]: Accepted password for manas from 192.168.1.10 port 52122 ssh2
 Mar 28 09:20:45 server git-daemon[5521]: error: Could not read from remote repository.
 Mar 28 10:05:12 server systemd[1]: [error] Failed to start Daily Cleanup Service.
 Mar 28 10:30:00 server git[6102]: error: Peer's certificate issuer has been marked as not trusted by the user.
